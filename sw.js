@@ -1,4 +1,4 @@
-const V='trip-268f29031c',F=['./','trip.bin','app.webmanifest','icon-180.png','lib/d3-array.min.js','lib/d3-geo.min.js','lib/bricolage.woff2','lib/figtree.woff2','map/world.json','map/paris.json','map/riviera.json'];
+const V='trip-5b4ab2464f',F=['./','trip.bin','app.webmanifest','icon-180.png','lib/d3-array.min.js','lib/d3-geo.min.js','lib/bricolage.woff2','lib/figtree.woff2','map/world.json','map/paris.json','map/riviera.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('trip-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* newest copy when online, saved copy when not */

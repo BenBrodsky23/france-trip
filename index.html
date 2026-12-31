@@ -17,7 +17,7 @@
 <style>
 @font-face{font-family:Brico;src:url(lib/bricolage.woff2) format("woff2");font-weight:800;font-display:swap}@font-face{font-family:Fig;src:url(lib/figtree.woff2) format("woff2");font-weight:400 800;font-display:swap}
 :root{--bg:#fdf6ea;--card:#fff;--ink:#17160f;--soft:#6b6658;--line:#f0e8d9;--blue:#2447c9;--red:#d9302a;--navy:#14286b;--green:#2c8f57;--ben:#2447c9;--mom:#d9302a;--both:#14286b;--top:env(safe-area-inset-top,0px);--bot:env(safe-area-inset-bottom,0px);--pw:min(100vw,480px)}
-[data-tab]{--map:0px}[data-tab=map]{--map:calc(100svh - 296px - var(--bot))}
+[data-tab]{--map:0px}[data-tab=map]{--map:calc(100svh - 316px - var(--bot))}
 *{box-sizing:border-box;min-width:0}[hidden],.hide{display:none!important}html,body{height:100%}
 body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:19px/1.35 Fig,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;overflow:hidden}
 h1,h2,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit;cursor:pointer;touch-action:manipulation}
@@ -26,7 +26,7 @@ canvas{position:fixed;top:0;left:calc(50% - var(--pw)/2);width:var(--pw);height:
 #app{position:fixed;top:0;bottom:0;left:calc(50% - var(--pw)/2);width:var(--pw);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}#app::-webkit-scrollbar{display:none}
 #gap{position:relative;height:var(--map)}[data-tab=map] #gap{touch-action:none}[data-tab=map] #app{overflow:hidden}[data-tab]:not([data-tab=map]) #gap>*{display:none}
 #loc{position:absolute;right:14px;bottom:14px;height:56px;padding:0 20px 0 16px;border-radius:28px;background:#fff;color:var(--blue);box-shadow:0 4px 14px #14286b33;display:flex;align-items:center;gap:8px;font-weight:700}#loc[aria-pressed=true]{background:var(--blue);color:#fff}
-.osm{position:absolute;left:12px;bottom:6px;font-size:13px;color:#4c4838;padding:4px 0}
+.osm{position:absolute;left:12px;top:calc(6px + var(--top));font-size:13px;color:#4c4838;padding:4px 0}
 #sheet{position:relative;min-height:calc(100% - var(--map));background:var(--bg);padding-bottom:calc(112px + var(--bot))}[data-tab=map] #sheet{border-radius:30px 30px 0 0}
 #body{padding:calc(18px + var(--top)) 16px 0;display:flex;flex-direction:column;gap:16px}[data-tab=map] #body{padding-top:14px}
 .in>*{animation:in .4s cubic-bezier(.2,.8,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(10px)}}
